@@ -1,0 +1,1 @@
+notes/journal-week01.md
